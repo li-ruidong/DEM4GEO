@@ -1,14 +1,16 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/DEM4Geo-logo-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/DEM4Geo-logo-light.svg">
-  <img alt="DEM4Geo" src="assets/DEM4Geo-logo-light.svg" width="640">
-</picture>
-
-### Discrete Element Method for Geomechanics
-
-GPU-accelerated simulation of granular materials and geomechanics.
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/DEM4Geo-header-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/DEM4Geo-header-light.svg">
+    <img alt="DEM4Geo" src="assets/DEM4Geo-header-light.svg" width="580">
+  </picture>
+  <br>
+  <strong>Discrete Element Method for Geomechanics</strong>
+  <br>
+  GPU-accelerated simulation of granular materials and geomechanics.
+</p>
 
 Developed by **Ruidong Li** and **Zhen-Yu Yin**
 
