@@ -1,4 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 112" width="480" height="112" role="img" aria-labelledby="title">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 88" width="360" height="88" role="img" aria-labelledby="title">
   <title id="title">DEM4Geo</title>
-  <text x="240" y="82" font-family="Arial, Helvetica, sans-serif" font-size="84" font-weight="700" letter-spacing="-3" text-anchor="middle" fill="#1F2328">DEM4<tspan fill="#16803D">Geo</tspan></text>
+  <g transform="translate(20 7) scale(.75)" stroke-width="2.8" stroke-linejoin="round">
+    <path d="M12 55 26 43 47 46 58 65 45 83 23 79Z" fill="#202934" stroke="#202934"/>
+    <path d="M42 23 57 11 80 15 88 35 73 54 56 50Z" fill="#A76D40" stroke="#A76D40"/>
+    <path d="M64 62 77 63 86 74 77 86 64 83 59 74Z" fill="#202934" stroke="#202934"/>
+  </g>
+  <text x="100" y="59" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="800" letter-spacing="-1.5" fill="#202934">DEM4<tspan fill="#248D80">Geo</tspan></text>
 </svg>
