@@ -13,8 +13,7 @@
 </p>
 
 <p>
-  Developed by <strong>Ruidong Li</strong> and <strong>Zhen-Yu Yin</strong><br>
-  GeoInvention
+  Developed by <strong>Ruidong Li</strong> and <strong>Zhen-Yu Yin</strong>
 </p>
 
 <p>
