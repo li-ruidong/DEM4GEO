@@ -3,7 +3,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/DEM4Geo-logo-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/DEM4Geo-logo-light.svg">
-  <img alt="DEM4Geo" src="assets/DEM4Geo-logo-light.svg" width="520">
+  <img alt="DEM4Geo" src="assets/DEM4Geo-logo-light.svg" width="640">
 </picture>
 
 ### Discrete Element Method for Geomechanics
